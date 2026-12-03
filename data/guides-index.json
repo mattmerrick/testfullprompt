@@ -1,0 +1,400 @@
+[
+  {
+    "slug": "best-board-games-by-age",
+    "title": "Best board games by age",
+    "pageType": "pillar",
+    "metaDescription": "Hand-picked board games sorted by age band — from first family nights to strategy-heavy teen tables.",
+    "intro": "Age labels on boxes lie. We sort by **real table tolerance**: reading level, turn length, and how mad Uncle Dave gets when he loses.",
+    "quickAnswer": "Ages 6–8: UNO, Connect 4, Qwixx. Ages 8–12: Ticket to Ride, Azul, King of Tokyo. Teens+: Codenames, Wingspan, Pandemic.",
+    "faqs": [
+      {
+        "q": "What is the best first strategy game for kids?",
+        "a": "Ticket to Ride or Azul — clear goals, minimal take-that, and adults still want to play."
+      },
+      {
+        "q": "How long should a family game take?",
+        "a": "Under 45 minutes for weeknights; save Terraforming Mars for birthdays."
+      }
+    ],
+    "filters": {},
+    "relatedGuideSlugs": [
+      "birthday-board-game-gifts",
+      "family-game-night-starters"
+    ]
+  },
+  {
+    "slug": "birthday-board-game-gifts",
+    "title": "Birthday board game gifts that always land",
+    "pageType": "pillar",
+    "metaDescription": "Budget-sorted birthday picks for kids, teens, and game-night hosts — no random Amazon roulette.",
+    "intro": "Birthday gifts need **low regret** and **high play rate**. These are the titles we would wrap ourselves.",
+    "quickAnswer": "Under $25: Codenames, Sushi Go!, Sequence. Under $50: Ticket to Ride, Pandemic, Azul.",
+    "faqs": [
+      {
+        "q": "Is Wingspan too advanced for a 10-year-old?",
+        "a": "Many 10-year-olds handle it with one teaching game; for easier wins pick Azul or King of Tokyo."
+      },
+      {
+        "q": "Do I need expansions?",
+        "a": "Base games only for gifts — expansions are for people who already love the box."
+      }
+    ],
+    "filters": {
+      "featured": true
+    },
+    "relatedGuideSlugs": [
+      "best-board-games-by-age"
+    ]
+  },
+  {
+    "slug": "family-game-night-starters",
+    "title": "Family game night starters",
+    "pageType": "pillar",
+    "metaDescription": "The shortest path from 'what should we play?' to a box everyone agrees on.",
+    "intro": "Game night dies in the **rules explanation**. Start with these teach-fast titles before you graduate to Catan negotiations.",
+    "quickAnswer": "Start with Sushi Go!, Qwixx, or King of Tokyo — one round in, everyone gets it.",
+    "faqs": [
+      {
+        "q": "How many players do I need?",
+        "a": "Most of our picks shine at 3–5; check the product page player count before you buy."
+      },
+      {
+        "q": "Co-op or competitive?",
+        "a": "Pandemic and The Crew for cooperative; Codenames for team vs team."
+      }
+    ],
+    "filters": {
+      "categories": [
+        "party",
+        "family-classics"
+      ]
+    },
+    "relatedGuideSlugs": [
+      "best-board-games-by-age"
+    ]
+  },
+  {
+    "slug": "board-games-under-10-for-6",
+    "title": "Board games under $10 for ages 6",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $10 for ages 6 — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $10** keeps birthday and holiday lists sane. These boxes fit ages 6 tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 10,
+      "audiences": [
+        "ages-6"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $10?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-10-for-8",
+    "title": "Board games under $10 for ages 8",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $10 for ages 8 — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $10** keeps birthday and holiday lists sane. These boxes fit ages 8 tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 10,
+      "audiences": [
+        "ages-8"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $10?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-10-for-teens",
+    "title": "Board games under $10 for teens",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $10 for teens — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $10** keeps birthday and holiday lists sane. These boxes fit teens tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 10,
+      "audiences": [
+        "teens"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $10?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-10-for-families",
+    "title": "Board games under $10 for all ages",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $10 for all ages — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $10** keeps birthday and holiday lists sane. These boxes fit all ages tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 10,
+      "audiences": [
+        "all-ages"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $10?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-25-for-6",
+    "title": "Board games under $25 for ages 6",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $25 for ages 6 — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $25** keeps birthday and holiday lists sane. These boxes fit ages 6 tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 25,
+      "audiences": [
+        "ages-6"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $25?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-25-for-8",
+    "title": "Board games under $25 for ages 8",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $25 for ages 8 — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $25** keeps birthday and holiday lists sane. These boxes fit ages 8 tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 25,
+      "audiences": [
+        "ages-8"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $25?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-25-for-teens",
+    "title": "Board games under $25 for teens",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $25 for teens — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $25** keeps birthday and holiday lists sane. These boxes fit teens tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 25,
+      "audiences": [
+        "teens"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $25?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-25-for-families",
+    "title": "Board games under $25 for all ages",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $25 for all ages — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $25** keeps birthday and holiday lists sane. These boxes fit all ages tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 25,
+      "audiences": [
+        "all-ages"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $25?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-50-for-6",
+    "title": "Board games under $50 for ages 6",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $50 for ages 6 — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $50** keeps birthday and holiday lists sane. These boxes fit ages 6 tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 50,
+      "audiences": [
+        "ages-6"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $50?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-50-for-8",
+    "title": "Board games under $50 for ages 8",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $50 for ages 8 — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $50** keeps birthday and holiday lists sane. These boxes fit ages 8 tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 50,
+      "audiences": [
+        "ages-8"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $50?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-50-for-teens",
+    "title": "Board games under $50 for teens",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $50 for teens — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $50** keeps birthday and holiday lists sane. These boxes fit teens tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 50,
+      "audiences": [
+        "teens"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $50?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  },
+  {
+    "slug": "board-games-under-50-for-families",
+    "title": "Board games under $50 for all ages",
+    "pageType": "programmatic",
+    "metaDescription": "Curated board games under $50 for all ages — real picks, not SEO fluff.",
+    "intro": "Shopping for **under $50** keeps birthday and holiday lists sane. These boxes fit all ages tables without hiding a 90-minute rulebook.",
+    "filters": {
+      "budgetTier": 50,
+      "audiences": [
+        "all-ages"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I find good games under $50?",
+        "a": "Yes — card games, quick fillers, and classics regularly sit at this tier on Amazon."
+      },
+      {
+        "q": "Why not show Amazon prices here?",
+        "a": "Prices move daily. We link out so you see today's price and availability."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "best-board-games-by-age",
+      "birthday-board-game-gifts"
+    ]
+  }
+]

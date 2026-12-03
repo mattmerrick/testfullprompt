@@ -1,0 +1,812 @@
+[
+  {
+    "id": "1",
+    "asin": "B005985WSK",
+    "slug": "ticket-to-ride",
+    "title": "Ticket to Ride",
+    "category": "strategy",
+    "budgetTier": 50,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "train",
+      "family"
+    ],
+    "featured": true,
+    "blurb": "Ticket to Ride earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Ticket to Ride after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "2",
+    "asin": "B00U26V4VQ",
+    "slug": "catan",
+    "title": "CATAN",
+    "category": "strategy",
+    "budgetTier": 50,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "settlers",
+      "classic"
+    ],
+    "featured": true,
+    "blurb": "CATAN earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked CATAN after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "3",
+    "asin": "B014QO8X6W",
+    "slug": "codenames",
+    "title": "Codenames",
+    "category": "party",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "word",
+      "party"
+    ],
+    "featured": true,
+    "blurb": "Codenames earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Codenames after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "4",
+    "asin": "B00IOSFRI0",
+    "slug": "splendor",
+    "title": "Splendor",
+    "category": "strategy",
+    "budgetTier": 50,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "engine-building"
+    ],
+    "featured": true,
+    "blurb": "Splendor earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Splendor after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "5",
+    "asin": "B077ZVD9X3",
+    "slug": "azul",
+    "title": "Azul",
+    "category": "strategy",
+    "budgetTier": 50,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "tiles",
+      "abstract"
+    ],
+    "featured": true,
+    "blurb": "Azul earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Azul after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "6",
+    "asin": "B00200KMEQ",
+    "slug": "carcassonne",
+    "title": "Carcassonne",
+    "category": "strategy",
+    "budgetTier": 50,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "tile-laying"
+    ],
+    "featured": false,
+    "blurb": "Carcassonne earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Carcassonne after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "7",
+    "asin": "B00ARHG9Z0",
+    "slug": "pandemic",
+    "title": "Pandemic",
+    "category": "cooperative",
+    "budgetTier": 50,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "co-op"
+    ],
+    "featured": true,
+    "blurb": "Pandemic earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Pandemic after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "8",
+    "asin": "B010TQY7A0",
+    "slug": "exploding-kittens",
+    "title": "Exploding Kittens",
+    "category": "party",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "humor",
+      "cards"
+    ],
+    "featured": false,
+    "blurb": "Exploding Kittens earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Exploding Kittens after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "9",
+    "asin": "B00A3LMM4Q",
+    "slug": "uno-classic",
+    "title": "UNO Classic",
+    "category": "card-games",
+    "budgetTier": 10,
+    "audiences": [
+      "ages-6",
+      "all-ages"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "cards",
+      "classic"
+    ],
+    "featured": true,
+    "blurb": "UNO Classic earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked UNO Classic after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"stocking stuffer\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "10",
+    "asin": "B076K4AFW7",
+    "slug": "wingspan",
+    "title": "Wingspan",
+    "category": "strategy",
+    "budgetTier": 100,
+    "audiences": [
+      "adults"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "birds",
+      "engine"
+    ],
+    "featured": true,
+    "blurb": "Wingspan earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Wingspan after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $100\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "11",
+    "asin": "B013HDUA4G",
+    "slug": "sushi-go",
+    "title": "Sushi Go!",
+    "category": "card-games",
+    "budgetTier": 10,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "drafting",
+      "family"
+    ],
+    "featured": true,
+    "blurb": "Sushi Go! earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Sushi Go! after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"stocking stuffer\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "12",
+    "asin": "B00I6ZLCBQ",
+    "slug": "qwixx",
+    "title": "Qwixx",
+    "category": "family-classics",
+    "budgetTier": 10,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "dice",
+      "quick"
+    ],
+    "featured": false,
+    "blurb": "Qwixx earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Qwixx after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"stocking stuffer\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "13",
+    "asin": "B00FBYBFRW",
+    "slug": "game-of-life",
+    "title": "The Game of Life",
+    "category": "family-classics",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-6",
+      "all-ages"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "classic"
+    ],
+    "featured": false,
+    "blurb": "The Game of Life earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked The Game of Life after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "14",
+    "asin": "B00A63Q5MC",
+    "slug": "clue",
+    "title": "Clue",
+    "category": "family-classics",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "mystery"
+    ],
+    "featured": false,
+    "blurb": "Clue earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Clue after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "15",
+    "asin": "B00FBY8ARK",
+    "slug": "monopoly-classic",
+    "title": "Monopoly Classic",
+    "category": "family-classics",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "classic"
+    ],
+    "featured": false,
+    "blurb": "Monopoly Classic earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Monopoly Classic after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "16",
+    "asin": "B00004WXOZ",
+    "slug": "scrabble",
+    "title": "Scrabble",
+    "category": "family-classics",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "word"
+    ],
+    "featured": false,
+    "blurb": "Scrabble earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Scrabble after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "17",
+    "asin": "B00000IV7S",
+    "slug": "sequence",
+    "title": "Sequence",
+    "category": "family-classics",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "cards",
+      "strategy"
+    ],
+    "featured": true,
+    "blurb": "Sequence earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Sequence after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "18",
+    "asin": "B0001HAI30",
+    "slug": "blokus",
+    "title": "Blokus",
+    "category": "family-classics",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-6",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "abstract"
+    ],
+    "featured": false,
+    "blurb": "Blokus earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Blokus after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "19",
+    "asin": "B00E64O0CU",
+    "slug": "connect-4",
+    "title": "Connect 4",
+    "category": "kids-starter",
+    "budgetTier": 10,
+    "audiences": [
+      "ages-6",
+      "all-ages"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "kids"
+    ],
+    "featured": false,
+    "blurb": "Connect 4 earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Connect 4 after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"stocking stuffer\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "20",
+    "asin": "B084DKHD3L",
+    "slug": "guess-who",
+    "title": "Guess Who?",
+    "category": "kids-starter",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-6",
+      "all-ages"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "kids"
+    ],
+    "featured": false,
+    "blurb": "Guess Who? earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Guess Who? after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "21",
+    "asin": "B00476CMH4",
+    "slug": "apples-to-apples",
+    "title": "Apples to Apples",
+    "category": "party",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "party",
+      "humor"
+    ],
+    "featured": false,
+    "blurb": "Apples to Apples earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Apples to Apples after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "22",
+    "asin": "B00000W2MI",
+    "slug": "taboo",
+    "title": "Taboo",
+    "category": "party",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "party"
+    ],
+    "featured": false,
+    "blurb": "Taboo earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Taboo after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "23",
+    "asin": "B00005N8C6",
+    "slug": "pictionary",
+    "title": "Pictionary",
+    "category": "party",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "drawing"
+    ],
+    "featured": false,
+    "blurb": "Pictionary earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Pictionary after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "24",
+    "asin": "B00E5MMGTC",
+    "slug": "camel-up",
+    "title": "Camel Up",
+    "category": "party",
+    "budgetTier": 50,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "betting",
+      "family"
+    ],
+    "featured": false,
+    "blurb": "Camel Up earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Camel Up after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "25",
+    "asin": "B00IL59AFI",
+    "slug": "king-of-tokyo",
+    "title": "King of Tokyo",
+    "category": "party",
+    "budgetTier": 50,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "dice",
+      "monsters"
+    ],
+    "featured": true,
+    "blurb": "King of Tokyo earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked King of Tokyo after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "26",
+    "asin": "B014DMSTKI",
+    "slug": "7-wonders-duel",
+    "title": "7 Wonders Duel",
+    "category": "two-player",
+    "budgetTier": 50,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "two-player"
+    ],
+    "featured": false,
+    "blurb": "7 Wonders Duel earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked 7 Wonders Duel after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "27",
+    "asin": "B003IMESB4",
+    "slug": "hanabi",
+    "title": "Hanabi",
+    "category": "cooperative",
+    "budgetTier": 10,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "co-op",
+      "cards"
+    ],
+    "featured": false,
+    "blurb": "Hanabi earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Hanabi after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"stocking stuffer\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "28",
+    "asin": "B00GAUDNZ4",
+    "slug": "love-letter",
+    "title": "Love Letter",
+    "category": "two-player",
+    "budgetTier": 10,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "micro",
+      "two-player"
+    ],
+    "featured": false,
+    "blurb": "Love Letter earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Love Letter after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"stocking stuffer\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "29",
+    "asin": "B007GE75HY",
+    "slug": "coup",
+    "title": "Coup",
+    "category": "party",
+    "budgetTier": 10,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.6,
+    "tags": [
+      "bluffing"
+    ],
+    "featured": false,
+    "blurb": "Coup earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Coup after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"stocking stuffer\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "30",
+    "asin": "B07VK9R7SM",
+    "slug": "the-crew",
+    "title": "The Crew",
+    "category": "cooperative",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.8,
+    "tags": [
+      "co-op",
+      "trick-taking"
+    ],
+    "featured": true,
+    "blurb": "The Crew earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked The Crew after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "31",
+    "asin": "B0095YTAH0",
+    "slug": "dominion",
+    "title": "Dominion",
+    "category": "strategy",
+    "budgetTier": 50,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "deck-building"
+    ],
+    "featured": false,
+    "blurb": "Dominion earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Dominion after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $50\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "32",
+    "asin": "B00000ISD4",
+    "slug": "lost-cities",
+    "title": "Lost Cities",
+    "category": "two-player",
+    "budgetTier": 25,
+    "audiences": [
+      "ages-8",
+      "all-ages"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "two-player",
+      "cards"
+    ],
+    "featured": false,
+    "blurb": "Lost Cities earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Lost Cities after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "33",
+    "asin": "B00NW2OSY0",
+    "slug": "patchwork",
+    "title": "Patchwork",
+    "category": "two-player",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "two-player",
+      "abstract"
+    ],
+    "featured": false,
+    "blurb": "Patchwork earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Patchwork after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "34",
+    "asin": "B000MVKFVO",
+    "slug": "hive",
+    "title": "Hive",
+    "category": "two-player",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "two-player",
+      "no-board"
+    ],
+    "featured": false,
+    "blurb": "Hive earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Hive after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "35",
+    "asin": "B019IW0E96",
+    "slug": "bears-vs-babies",
+    "title": "Bears vs Babies",
+    "category": "party",
+    "budgetTier": 25,
+    "audiences": [
+      "teens",
+      "adults"
+    ],
+    "ratingMin": 4.5,
+    "tags": [
+      "humor"
+    ],
+    "featured": false,
+    "blurb": "Bears vs Babies earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Bears vs Babies after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $25\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "36",
+    "asin": "B01MY4MHVP",
+    "slug": "terraforming-mars",
+    "title": "Terraforming Mars",
+    "category": "strategy",
+    "budgetTier": 100,
+    "audiences": [
+      "adults"
+    ],
+    "ratingMin": 4.7,
+    "tags": [
+      "heavy",
+      "strategy"
+    ],
+    "featured": false,
+    "blurb": "Terraforming Mars earns a spot on our list because it plays fast, teaches quickly, and keeps both kids and adults at the table without a rulebook marathon.",
+    "whyWeLoveIt": "We picked Terraforming Mars after checking Amazon ratings, shelf-life (people still buy it years later), and whether it fits a real \"under $100\" gift budget.",
+    "active": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  }
+]
