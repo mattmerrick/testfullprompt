@@ -1,0 +1,63 @@
+{
+  "name": "BoardUnder",
+  "niche": "Family board games",
+  "budgetTiers": [
+    10,
+    25,
+    50,
+    100,
+    150
+  ],
+  "categories": [
+    {
+      "slug": "family-classics",
+      "label": "Family classics"
+    },
+    {
+      "slug": "strategy",
+      "label": "Strategy"
+    },
+    {
+      "slug": "party",
+      "label": "Party games"
+    },
+    {
+      "slug": "cooperative",
+      "label": "Cooperative"
+    },
+    {
+      "slug": "kids-starter",
+      "label": "Kids & starters"
+    },
+    {
+      "slug": "two-player",
+      "label": "Two-player"
+    },
+    {
+      "slug": "card-games",
+      "label": "Card games"
+    }
+  ],
+  "audiences": [
+    {
+      "slug": "ages-6",
+      "label": "Ages 6+"
+    },
+    {
+      "slug": "ages-8",
+      "label": "Ages 8+"
+    },
+    {
+      "slug": "teens",
+      "label": "Teens"
+    },
+    {
+      "slug": "adults",
+      "label": "Adults"
+    },
+    {
+      "slug": "all-ages",
+      "label": "All ages"
+    }
+  ]
+}
